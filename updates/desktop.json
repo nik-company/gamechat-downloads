@@ -1,33 +1,33 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNy80RU5xOGFYL0lVNGwvQkxqNWgza0RkLzVXNHd1NktmV1FhTWxuV3FvclYyQWZlQTlQdFRab3VmWGlPWUx3OGY0S3NJOEpXQUFkMDhBWU1uekwzVkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0NDY2CWZpbGU6R2FtZUNoYXQtd2luZG93cy14NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYKOXdYVm9ybTJWUXAzdlpBZlBoWjdTS1pKcUFCQUpiRmcyT3Zrd0xYMlFLM2tHQU9mMzZUSzhQM2ttb0lRRlpMVU90WS9SQ0tObG02b0o3Q2s1eExSRFE9PQo=",
-      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.6/GameChat-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNzVYMnJrM3pRS2t2dVRsQUlpM2s2djFzeEJldVhnd0dDZ2JXUDFsdTNuNXdBNU1zRWxqMWtIeG03Zk16R2NFVTB4cjhhWW9FdTBNV0pla1hNVUFtMEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMDY4CWZpbGU6R2FtZUNoYXQtd2luZG93cy14NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjcKaGZZTXNvdmhaU0NwditWQlA0R1YvSjRTWEVvT1UvKzhPZGo2bS8vcmpnT2pLNnJjeFgzeDZGUlhpTDIySlI3L3lTTXFmMGZ2RWhwVS9pcEZUR2ZHQ2c9PQo=",
+      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.7/GameChat-windows-x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNzVEVEZGYk5yYTJ1QVRqSURENEZzUG5jVktuWm1aZ0VpdTBNZXV5ZkQ2RFN1RXlncC9rc1I1TTQ0NU9iRDVxTGZ5MUh2bzFjdEJZem00U0d6S25OZWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0NDY2CWZpbGU6R2FtZUNoYXQtd2luZG93cy14NjQubXNpCXZlcnNpb246MS4wLjYKaGRlOVFvbThPcXlEZnhCMHhuMHJGbWVReGJSOExFMTFOSU1xaGhOcC9TT0ZhUUc0U1ZWNnJjaXpVT2h1Q3FvQ1BJZ2dOZUhlcEpEVkI5OXNIU0REQmc9PQo=",
-      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.6/GameChat-windows-x64.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNy9UVHQ5U2txUkt2S3VuQUpGaWt4aDVyQ3M0MVcxWC96bzlZM043WnNlT3M5OWZyT0EvTGZuWnVFeDM4eVlDaHJKNFZhNnB1TDFLTDc2Ymkwb1ZVRGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMDY4CWZpbGU6R2FtZUNoYXQtd2luZG93cy14NjQubXNpCXZlcnNpb246MS4wLjcKS2lmb0dvKzcxdWhkL1pxblpreENWRGFwaVl6ejZiK3FBNjNya3NJOGorM3hrN3BUMWRzRDVTTmd0MEthZW9YZHpvUVJzeXlqZE1CdkFXZENSc0dlRFE9PQo=",
+      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.7/GameChat-windows-x64.msi"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNzhqOC9aaWJuWFQxQk15dzRsM1A2RkRmWjRWSTl5WE1SN2tEM3lLQUFMVk5SeTF3dW45WGJ0OGpmSm9uWnpqY0M5QnI1RTBsT1haS1MwbzJMTlh2bVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0NDY2CWZpbGU6R2FtZUNoYXQtbGludXgteDY0LkFwcEltYWdlCXZlcnNpb246MS4wLjYKbVQrWEpFMXg0WHRBU1k1eVpGNm1hZ1U4R3dwbFdtbnpWRm1scDRNUG0wcGVNUklZdTRocWJ6cFQ4OWpuaElPZk9vRFh6Q0drRjFYQVYzbzVYaWt1QXc9PQo=",
-      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.6/GameChat-linux-x64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNzRqS0dDeVJlRGFPbldyY3k3dDd5MHRUTXF5cU83bDA0S0dkcUp3eFBPbFpRc1p3ZXFvM3BRZ2pPWXd6ZDV3MzArVWVaMm9FN0NBTmNTandNNUt5aEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMDY3CWZpbGU6R2FtZUNoYXQtbGludXgteDY0LkFwcEltYWdlCXZlcnNpb246MS4wLjcKZ0hnZ3k5UFdXc2lCSUV5TTZzajA4bzJ3bkwrNDhOZGEzWmszUjlvcGhTVG8ycE5lWmlOcmRKMVZFNnpCNEtwYm5aNE1yRUgwdEhVcGpXbExsU0hzQWc9PQo=",
+      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.7/GameChat-linux-x64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNzFIcFhQblpBbjRBYWx5Vkt4Q1lId2ZYYjg2czlnNnM3NUZ0cjBrWUFDUE02bTVyR09iQnk2d1BRaXdnb2J1VmkyL1BhM2tlL0hpSmk2ZlJtOGNwNkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0NDY2CWZpbGU6R2FtZUNoYXQtbGludXgteDY0LmRlYgl2ZXJzaW9uOjEuMC42Cjk2K1ErQXE5MnZhdzVERE1pUjg2NWcxMkdHM0Rlb2JxazdzT1pyWjl6dExjWWV2NUt2SWRPS1R2OGxtSTBmYjR0NzZYRytpbW40NUY1LzlXK0lwekN3PT0K",
-      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.6/GameChat-linux-x64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNzRYMzhzWjJRM3M5UW96eUtROENkOVF2cUVJQm1UNW9zQS9oZE5TcWx6K0l4WU1zYUp6Wm8ralJQcDdKRE1hdms3c2xRSVRtYnNBMXJ3RkFEVm16Q2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMDY3CWZpbGU6R2FtZUNoYXQtbGludXgteDY0LmRlYgl2ZXJzaW9uOjEuMC43Cm05dFdxSTN2enNiVGxRRGV4MDFWZ0ZIQzZsL1dsZHBBMHlPcnJROGtQR3ltdm1qTVJLY0NsOHJpTDhuR2lSV2M5UkhRbXpMUWZ6WGY3WXRTSXNvSUNRPT0K",
+      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.7/GameChat-linux-x64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNzZ6RGhneXFmZXdTYUVMeW5hZFlXMEN4M2xOQWJLcGdvZmF0VmVTdTc1U0ZzVjFnZVM4K2NMVEN5ZVJIdkFyUEFITHRGZGZ3dW4yS29BT0M5RTBHRVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0NDY2CWZpbGU6R2FtZUNoYXQtbGludXgteDY0LnJwbQl2ZXJzaW9uOjEuMC42CmllSnJTS0JwRXQ4OU82V01BZm81N1BFUXRUcXVDZi95aUlGOWZEdUhVU0I1QlV3NnhqODNhTXd0eldEaC9xSy96OW1iZDlvWmtoZThjQzZvc0RwUkF3PT0K",
-      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.6/GameChat-linux-x64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQN3c0VUFUUmtMQUNRbXp4MVFqaHNlTDFWdFkyU3AvTGhTY3lJUFpPSGVaaWZ2Z3ZDTmNsaGxlYUZyNmV1ZjEweHpPMC9udTVGbUFIS0NIRU5QOWVNRWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMDY3CWZpbGU6R2FtZUNoYXQtbGludXgteDY0LnJwbQl2ZXJzaW9uOjEuMC43CldwUWdpYTA3VUllSE0xMmRsT1RsZElKdmVTVXF3Z21YUXVWZGdjQ0RtUnh0ZmU0anRwZ3BiWGRNSDdEWDdDWG5iU2lxTjBUNXBiKy9TM1F4SkdobUFBPT0K",
+      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.7/GameChat-linux-x64.rpm"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQN3pHVjhFNDl0SHB0SXZ5amhOUHo3b2FCY3hPMEV4MklYQmlOa2xJcUxab0FXYUZQV0dsSzl3TVBtMXBzUU4wcXdHWjJjd3FrenYwY2pvTWN5ZGRWdndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0NDY2CWZpbGU6R2FtZUNoYXQtbWFjb3MtdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNgo4YUxIYU56anpEd3FPZStSa0VQemZXMHpUcytES1lVMU9GM2t2VWpnNzBicXJqeXR6Y3lSem4yY3d0cHMxcmlWMHF6cGpOUWVqRllJb1FpNWNBVGxCUT09Cg==",
-      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.6/GameChat-macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNzlPSnJUREZMNEsvWlkyWnVkT2FGR1JmbU5BQ2tOdHRCMkhpa3VqczZ2QlhzaEZLY1NIcHVMZ1hHYmNHU3VucDZ3YnIreWJzSURFRG9SUTNyeEc2N2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMDY4CWZpbGU6R2FtZUNoYXQtbWFjb3MtdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNwp4WnJlUHM3MzR6bFo4TVYwdW9va3N3SnJsZmJvamx3TGc0TlRKNjdMb1o0V1pRZWhFczd0SDViRzBOL3RlbFJuZEpOcHNzNllsT290TjI2MmtCdGVEZz09Cg==",
+      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.7/GameChat-macos-universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQN3pHVjhFNDl0SHB0SXZ5amhOUHo3b2FCY3hPMEV4MklYQmlOa2xJcUxab0FXYUZQV0dsSzl3TVBtMXBzUU4wcXdHWjJjd3FrenYwY2pvTWN5ZGRWdndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0NDY2CWZpbGU6R2FtZUNoYXQtbWFjb3MtdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNgo4YUxIYU56anpEd3FPZStSa0VQemZXMHpUcytES1lVMU9GM2t2VWpnNzBicXJqeXR6Y3lSem4yY3d0cHMxcmlWMHF6cGpOUWVqRllJb1FpNWNBVGxCUT09Cg==",
-      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.6/GameChat-macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURlRUTXF1OEVQNzlPSnJUREZMNEsvWlkyWnVkT2FGR1JmbU5BQ2tOdHRCMkhpa3VqczZ2QlhzaEZLY1NIcHVMZ1hHYmNHU3VucDZ3YnIreWJzSURFRG9SUTNyeEc2N2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMDY4CWZpbGU6R2FtZUNoYXQtbWFjb3MtdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuNwp4WnJlUHM3MzR6bFo4TVYwdW9va3N3SnJsZmJvamx3TGc0TlRKNjdMb1o0V1pRZWhFczd0SDViRzBOL3RlbFJuZEpOcHNzNllsT290TjI2MmtCdGVEZz09Cg==",
+      "url": "https://github.com/nik-company/gamechat-downloads/releases/download/v1.0.7/GameChat-macos-universal.app.tar.gz"
     }
   }
 }
